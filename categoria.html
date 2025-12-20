@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/logo/logo_resized.png">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Destinos turísticos</title>
@@ -15,7 +17,7 @@
     <header class="categoria-header" data-aos="fade-up">
       <h1>Destinos destacados</h1>
       <p>
-        Explora una selección de lugares únicos alrededor del mundo. Cada destino 
+        Explora una selección de lugares únicos alrededor del mundo. Cada destino
         ha sido elegido por su belleza, cultura y experiencias inolvidables.
       </p>
     </header>
@@ -24,7 +26,19 @@
 
       <article class="tarjeta" data-aos="fade-up">
         <a href="./det1.html">
-          <img src="./assets/img/categoria/santorini.jpg" alt="Casas blancas y cúpulas azules de Santorini">
+          <picture>
+            <source type="image/webp" srcset="
+      ./assets/img/categoria/santorini.jpg?as=webp&width=400 400w,
+      ./assets/img/categoria/santorini.jpg?as=webp&width=800 800w,
+      ./assets/img/categoria/santorini.jpg?as=webp&width=1200 1200w
+    " sizes="(max-width: 768px) 90vw, 400px">
+
+            <img src="./assets/img/categoria/santorini.jpg" srcset="
+      ./assets/img/categoria/santorini.jpg?width=400 400w,
+      ./assets/img/categoria/santorini.jpg?width=800 800w,
+      ./assets/img/categoria/santorini.jpg?width=1200 1200w
+    " sizes="(max-width: 768px) 90vw, 400px" alt="Casas blancas y cúpulas azules de Santorini">
+          </picture>
           <div class="tarjeta-contenido">
             <h2>Santorini, Grecia</h2>
             <p>Casas blancas junto al mar Egeo, atardeceres inolvidables y un ambiente mediterráneo único.</p>
@@ -34,7 +48,20 @@
 
       <article class="tarjeta" data-aos="fade-up">
         <a href="./det2.html">
-          <img src="./assets/img/categoria/petra.jpg" alt="Tesoro de Petra tallado en roca">
+          <picture>
+            <source type="image/webp" srcset="
+      ./assets/img/categoria/petra.jpg?as=webp&width=400 400w,
+      ./assets/img/categoria/petra.jpg?as=webp&width=800 800w,
+      ./assets/img/categoria/petra.jpg?as=webp&width=1200 1200w
+    " sizes="(max-width: 768px) 90vw, 400px">
+
+            <img src="./assets/img/categoria/petra.jpg" srcset="
+      ./assets/img/categoria/petra.jpg?width=400 400w,
+      ./assets/img/categoria/petra.jpg?width=800 800w,
+      ./assets/img/categoria/petra.jpg?width=1200 1200w
+    " sizes="(max-width: 768px) 90vw, 400px" alt="Tesoro de Petra tallado en roca">
+          </picture>
+
           <div class="tarjeta-contenido">
             <h2>Petra, Jordania</h2>
             <p>La emblemática ciudad rosa del desierto, tallada directamente en piedra.</p>
@@ -44,7 +71,20 @@
 
       <article class="tarjeta" data-aos="fade-up">
         <a href="./det3.html">
-          <img src="./assets/img/categoria/reikiavik.jpg" alt="Auroras boreales sobre Islandia">
+          <picture>
+            <source type="image/webp" srcset="
+      ./assets/img/categoria/reikiavik.jpg?as=webp&width=400 400w,
+      ./assets/img/categoria/reikiavik.jpg?as=webp&width=800 800w,
+      ./assets/img/categoria/reikiavik.jpg?as=webp&width=1200 1200w
+    " sizes="(max-width: 768px) 90vw, 400px">
+
+            <img src="./assets/img/categoria/reikiavik.jpg" srcset="
+      ./assets/img/categoria/reikiavik.jpg?width=400 400w,
+      ./assets/img/categoria/reikiavik.jpg?width=800 800w,
+      ./assets/img/categoria/reikiavik.jpg?width=1200 1200w
+    " sizes="(max-width: 768px) 90vw, 400px" alt="Auroras boreales sobre Islandia">
+          </picture>
+
           <div class="tarjeta-contenido">
             <h2>Reikiavik, Islandia</h2>
             <p>Aventuras árticas, paisajes volcánicos y la posibilidad de ver auroras boreales.</p>
@@ -59,4 +99,5 @@
 
   <script type="module" src="./js/app.js"></script>
 </body>
+
 </html>

@@ -38,7 +38,7 @@ header nav {
   display: flex;
   gap: 1rem;
   align-items: center;
-  padding: 1rem;
+  padding: 0.5rem;
   background: #0077cc;
 }
 
@@ -46,7 +46,6 @@ header nav a {
   color: white;
   text-decoration: none;
 }
-
 
 .skip-link {
   display: inline-block;
@@ -97,7 +96,6 @@ header nav a {
   font-weight: bold;
 }
 
-
 .intro {
   padding: 2rem;
   max-width: 900px;
@@ -105,6 +103,73 @@ header nav a {
   text-align: center;
 }
 
+.hero-wave {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 120px;
+  overflow: hidden;
+}
+
+.wave {
+  animation: wave-scroll 18s linear infinite;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+}
+
+.logo-dpi {
+  width: 50px;
+  height: auto;
+}
+
+.hero img {
+  clip-path: inset(0 round 30px 30px 30px 30px);
+}
+
+@keyframes wave-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-1620px);
+  }
+}
+
+.wave path {
+  fill: #07c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wave {
+    animation: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-wave {
+    height: 80px;
+  }
+}
+
+.tarjeta:hover img,
+.tarjeta:focus-within img {
+  clip-path: polygon(8% 0%,
+      92% 0%,
+      100% 20%,
+      100% 80%,
+      92% 100%,
+      8% 100%,
+      0% 80%,
+      0% 20%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tarjeta img {
+    transition: none;
+    clip-path: none;
+  }
+}
 
 .categoria-header {
   max-width: 800px;

@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/logo/logo_resized.png">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Santorini - Detalle</title>
@@ -13,13 +15,15 @@
   <main id="contenido" class="detalle">
 
     <h1 data-aos="fade-up">Santorini (Grecia)</h1>
+    <picture>
+      <source media="(max-width: 768px)" srcset="./assets/img/detalles/santorini2.jpg?as=webp" type="image/webp">
 
-    <img 
-      class="destacada" 
-      src="./assets/img/detalles/santorini1.jpg" 
-      alt="Casas blancas y mar azul en Santorini"
-      data-aos="zoom-in"
-    >
+      <source media="(max-width: 768px)" srcset="./assets/img/detalles/santorini2.jpg">
+      <source media="(min-width: 769px)" srcset="./assets/img/detalles/santorini1.jpg?as=webp" type="image/webp">
+
+      <img class="destacada" src="./assets/img/detalles/santorini1.jpg" alt="Casas blancas y mar azul en Santorini"
+        data-aos="zoom-in">
+    </picture>
 
     <div data-aos="fade-up">
       <p>
@@ -44,18 +48,54 @@
 
     <div data-aos="fade-up">
 
-      <img src="./assets/img/detalles/santorini2.jpg" alt="Vista de Oia">
-      <img src="./assets/img/detalles/santorini3.jpg" alt="Playa negra">
-      <img src="./assets/img/detalles/santorini4.jpg" alt="Acantilados de Santorini">
+      <picture>
+        <source type="image/webp" srcset="
+            ./assets/img/detalles/santorini2.jpg?as=webp&width=400 400w,
+            ./assets/img/detalles/santorini2.jpg?as=webp&width=800 800w,
+            ./assets/img/detalles/santorini2.jpg?as=webp&width=1200 1200w
+          " sizes="(max-width: 768px) 90vw, 800px">
+
+        <img src="./assets/img/detalles/santorini2.jpg" srcset="
+            ./assets/img/detalles/santorini2.jpg?width=400 400w,
+            ./assets/img/detalles/santorini2.jpg?width=800 800w,
+            ./assets/img/detalles/santorini2.jpg?width=1200 1200w
+          " sizes="(max-width: 768px) 90vw, 800px" alt="Vista de Oia">
+      </picture>
+
+      <picture>
+        <source type="image/webp" srcset="
+            ./assets/img/detalles/santorini3.jpg?as=webp&width=400 400w,
+            ./assets/img/detalles/santorini3.jpg?as=webp&width=800 800w,
+            ./assets/img/detalles/santorini3.jpg?as=webp&width=1200 1200w
+          " sizes="(max-width: 768px) 90vw, 800px">
+
+        <img src="./assets/img/detalles/santorini3.jpg" srcset="
+            ./assets/img/detalles/santorini3.jpg?width=400 400w,
+            ./assets/img/detalles/santorini3.jpg?width=800 800w,
+            ./assets/img/detalles/santorini3.jpg?width=1200 1200w
+          " sizes="(max-width: 768px) 90vw, 800px" alt="Playa negra de Santorini">
+      </picture>
+
+      <picture>
+        <source type="image/webp" srcset="
+            ./assets/img/detalles/santorini4.jpg?as=webp&width=400 400w,
+            ./assets/img/detalles/santorini4.jpg?as=webp&width=800 800w,
+            ./assets/img/detalles/santorini4.jpg?as=webp&width=1200 1200w
+          " sizes="(max-width: 768px) 90vw, 800px">
+
+        <img src="./assets/img/detalles/santorini4.jpg" srcset="
+            ./assets/img/detalles/santorini4.jpg?width=400 400w,
+            ./assets/img/detalles/santorini4.jpg?width=800 800w,
+            ./assets/img/detalles/santorini4.jpg?width=1200 1200w
+          " sizes="(max-width: 768px) 90vw, 800px" alt="Acantilados de Santorini">
+      </picture>
+
     </div>
 
     <h2 data-aos="fade-up">Vídeo</h2>
 
     <div data-aos="zoom-in">
-      <iframe
-
-        src="https://www.youtube.com/embed/4zAEDLwl9HI?si=BF56JKYdFoYPhLt1"
-        title="Vídeo turístico de Santorini"
+      <iframe src="https://www.youtube.com/embed/4zAEDLwl9HI?si=BF56JKYdFoYPhLt1" title="Vídeo turístico de Santorini"
         allowfullscreen>
       </iframe>
     </div>
@@ -66,4 +106,5 @@
 
   <script type="module" src="./js/app.js"></script>
 </body>
+
 </html>

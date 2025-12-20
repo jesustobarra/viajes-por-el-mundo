@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/logo/logo_resized.png">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Viajes por el Mundo</title>
@@ -11,18 +13,73 @@
   <include src="./components/header.html"></include>
 
   <header class="hero">
-     <img src="./assets/img/portada/hero.jpg" alt="Imagen panorámica de un destino turístico" class="hero-bg">
+  <picture>
+  <source
+    type="image/avif"
+    srcset="
+      ./assets/img/portada/hero.jpg?as=avif&width=480 480w,
+      ./assets/img/portada/hero.jpg?as=avif&width=768 768w,
+      ./assets/img/portada/hero.jpg?as=avif&width=1200 1200w,
+      ./assets/img/portada/hero.jpg?as=avif&width=1800 1800w
+    "
+    sizes="100vw">
 
-    <div class="hero-content" data-aos="fade-up">
+  <source
+    type="image/webp"
+    srcset="
+      ./assets/img/portada/hero.jpg?as=webp&width=480 480w,
+      ./assets/img/portada/hero.jpg?as=webp&width=768 768w,
+      ./assets/img/portada/hero.jpg?as=webp&width=1200 1200w,
+      ./assets/img/portada/hero.jpg?as=webp&width=1800 1800w
+    "
+    sizes="100vw">
+
+  <img
+    class="hero-bg"
+    src="./assets/img/portada/hero.jpg?width=1200"
+    srcset="
+      ./assets/img/portada/hero.jpg?width=480 480w,
+      ./assets/img/portada/hero.jpg?width=768 768w,
+      ./assets/img/portada/hero.jpg?width=1200 1200w,
+      ./assets/img/portada/hero.jpg?width=1800 1800w
+    "
+    sizes="100vw"
+    alt="Imagen panorámica de un destino turístico"
+    loading="eager"
+    decoding="async">
+</picture>
+
+
+    <div class="hero-content">
       <h1>Explora el Mundo</h1>
       <p>Descubre destinos únicos, culturas fascinantes y aventuras inolvidables.</p>
-
       <a class="btn-primario" href="./categoria.html">Explorar destinos</a>
     </div>
+
+    <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <g class="wave">
+        <path d="
+        M0,80
+C160,65 340,105 520,78
+C710,55 920,110 1100,82
+C1260,62 1460,98 1620,80
+C1780,70 1960,115 2160,76
+C2320,58 2540,102 2700,84
+C2860,68 3060,108 3240,80
+L3240,120
+L0,120
+Z
+
+
+      " />
+      </g>
+    </svg>
+
+
   </header>
 
   <main id="contenido">
-    <section class="intro" data-aos="fade-up">
+    <section class="intro">
       <h2>Tu viaje empieza aquí</h2>
       <p>
         Bienvenido a una guía interactiva creada para ayudarte a descubrir rincones increíbles del planeta.
@@ -35,4 +92,5 @@
 
   <script type="module" src="./js/app.js"></script>
 </body>
+
 </html>
