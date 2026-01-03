@@ -35,7 +35,7 @@
     class="destacada"
     src="./assets/img/detalles/petra1.jpg"
     alt="El Tesoro de Petra tallado en roca"
-    data-aos="zoom-in">
+    data-aos="zoom-in" loading="eager" decoding="async">
 </picture>
 
     <div data-aos="fade-up">
@@ -65,21 +65,21 @@
         <source srcset="./assets/img/detalles/petra2.jpg?as=webp" type="image/webp">
         <img
           src="./assets/img/detalles/petra2.jpg"
-          alt="Desfiladero del Siq en Petra">
+          alt="Desfiladero del Siq en Petra" loading="lazy" decoding="async">
       </picture>
 
       <picture>
         <source srcset="./assets/img/detalles/petra3.jpg?as=webp" type="image/webp">
         <img
           src="./assets/img/detalles/petra3.jpg"
-          alt="Monasterio de Petra">
+          alt="Monasterio de Petra" loading="lazy" decoding="async">
       </picture>
 
       <picture>
         <source srcset="./assets/img/detalles/petra4.jpg?as=webp" type="image/webp">
         <img
           src="./assets/img/detalles/petra4.jpg"
-          alt="Ruinas y montañas en Petra">
+          alt="Ruinas y montañas en Petra" loading="lazy" decoding="async">
       </picture>
 
     </div>
@@ -90,14 +90,14 @@
       <iframe
         src="https://www.youtube.com/embed/SZ5JjLdzQ1o"
         title="Vídeo turístico de Petra"
-        allowfullscreen>
+        allowfullscreen loading="lazy">
       </iframe>
     </div>
 
   </main>
 
   <include src="./components/footer.html"></include>
-  <script type="module" src="./js/app.js"></script>
+  <script defer type="module" src="./js/app.js"></script>
 
 </body>
 </html>

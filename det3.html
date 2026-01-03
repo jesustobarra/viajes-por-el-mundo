@@ -37,7 +37,7 @@
     class="destacada"
     src="./assets/img/detalles/reikiavik1.jpg"
     alt="Aurora boreal sobre Reikiavik"
-    data-aos="zoom-in">
+    data-aos="zoom-in" loading="eager" decoding="async">
 </picture>
 
 
@@ -70,21 +70,21 @@
         <source srcset="./assets/img/detalles/reikiavik2.jpg?as=webp" type="image/webp">
         <img
           src="./assets/img/detalles/reikiavik2.jpg"
-          alt="Vista aérea de Reikiavik">
+          alt="Vista aérea de Reikiavik" loading="lazy" decoding="async">
       </picture>
 
       <picture>
         <source srcset="./assets/img/detalles/reikiavik3.jpg?as=webp" type="image/webp">
         <img
           src="./assets/img/detalles/reikiavik3.jpg"
-          alt="Iglesia Hallgrímskirkja en Reikiavik">
+          alt="Iglesia Hallgrímskirkja en Reikiavik" loading="lazy" decoding="async">
       </picture>
 
       <picture>
         <source srcset="./assets/img/detalles/reikiavik4.jpg?as=webp" type="image/webp">
         <img
           src="./assets/img/detalles/reikiavik4.jpg"
-          alt="Paisaje volcánico cerca de Reikiavik">
+          alt="Paisaje volcánico cerca de Reikiavik" loading="lazy" decoding="async">
       </picture>
 
     </div>
@@ -95,14 +95,14 @@
       <iframe
         src="https://www.youtube.com/embed/6ngKANqLGpU"
         title="Vídeo turístico de Reikiavik"
-        allowfullscreen>
+        allowfullscreen loading="lazy">
       </iframe>
     </div>
 
   </main>
 
   <include src="./components/footer.html"></include>
-  <script type="module" src="./js/app.js"></script>
+  <script defer type="module" src="./js/app.js"></script>
 
 </body>
 </html>
